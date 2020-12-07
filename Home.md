@@ -1,3 +1,5 @@
 Welcome to the ConwaysGameOfLife wik
 
 https://imgur.com/Rx3IPyu
+
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/Rx3IPyu" data-context="false" ><a href="//imgur.com/a/Rx3IPyu"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
