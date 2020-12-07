@@ -7,3 +7,5 @@ https://imgur.com/Rx3IPyu
 ![image](https://github.com/JoshuaSBrown/ConwaysGameOfLife.wiki/blob/purp_circ.png/purp_circ.png)
 
 ![image2](./purple_circ.png)
+
+![image2](../purp_circ.png/purp_circ.png)
