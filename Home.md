@@ -8,7 +8,7 @@ https://imgur.com/Rx3IPyu
 
 ![image2](./purple_circ.png)
 
-![image2](../purp_circ.png/purp_circ.png)
+![image3](../purp_circ.png/purp_circ.png)
 
 <img src="../purp_circ.png/purp_circ.png?raw=true"  />
 
@@ -17,4 +17,4 @@ https://imgur.com/Rx3IPyu
 ![Image](https://github.com/JoshuaSBrown/ConwaysGameOfLife/blob/clean_branch/purple_circ.png?raw=true)
 
 
-![Image](../blob/purp_circ.png/purp_circ.png?raw=true)
+![Image](../purp_circ.png/purp_circ.png?raw=true)
