@@ -15,3 +15,6 @@ https://imgur.com/Rx3IPyu
 ![Image](../blob/purp_circ.png/purp_circ.png?raw=true)
 
 ![Image](https://github.com/JoshuaSBrown/ConwaysGameOfLife/blob/clean_branch/purple_circ.png?raw=true)
+
+
+![Image](../blob/purp_circ.png/purp_circ.png?raw=true)
